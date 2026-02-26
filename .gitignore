@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environment
+venv/
+env/
+myenv/
+ENV/
+.venv/
+.python-version
+
+# VSCode settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Flask/SQLAlchemy
+instance/
+*.sqlite3
+*.db
+
+# Logs
+*.log
+
+# Compiled files
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Pytest cache
+.pytest_cache/
+
+# Coverage reports
+htmlcov/
+.coverage
+
+# Node modules (if any frontend work)
+node_modules/
+
+# Backup files
+*~
+*.bak
+
+# OneDrive sync files
+*.tmp
+~$*
+
+# Ignore secrets (if any)
+.env
+.env.*
+
+# Ignore static build artifacts
+/static/build/
